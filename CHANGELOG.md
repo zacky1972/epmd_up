@@ -5,6 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.6] - 2026-12-25
+
+## Changed
+
+- fix: issue on mix hex.audit and config.exs
+
+### Dependencies
+
+- Bump spellweaver from 0.1.4 to 0.1.8
+- Bump credo from 1.7.12 to 1.7.19
+- Bump igniter from 0.6.30 to 0.8.1
+- Bump nstandard from 0.1.1 to 0.5.0
+- Bump ex_doc from 0.40.1 to 0.40.3
+
+### CI/CD
+
+- Update Elixir and OTP versions in CI workflow (#68) (#79)
+- Update CI workflow to use newer OS versions and remove macOS, temporally
+- Bump actions/checkout from 5 to 7
+- Bump erlef/setup-beam from 1.20.4 to 1.24.1
+- Bump jdx/mise-action from 3 to 4.2.3
+
 ## [1.0.5] - 2025-10-8
 
 ### Changed
